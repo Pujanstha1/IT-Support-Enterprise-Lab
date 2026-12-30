@@ -1,7 +1,5 @@
 # Windows Server 2022 Installation (DC01)
 
-> **Status:** Draft. Tick each step only after completing it.
-
 ## Objective
 Build a Windows Server 2022 VM ready to become a domain controller.
 
@@ -14,7 +12,7 @@ VMware Workstation Pro on Windows 11, Windows Server 2022 ISO, host with 16 GB R
 ## Diagram
 ```mermaid
 flowchart LR
-    Host["Windows 11 host"] --- NAT["VMnet8 192.168.50.0/24, gateway .2"] --- DC01["DC01 192.168.50.10"]
+    Host["Windows 11 host"] --- NAT["VMnet8 192.168.50.0/24, gateway 192.168.50.2"] --- DC01["DC01 192.168.50.10"]
 ```
 
 ## Part 1: Virtual Network Editor (done before creating VMs)
@@ -35,12 +33,14 @@ Steps:
 4. Open NAT Settings and confirm the gateway.
 5. Run `ipconfig` on the host and check the VMnet8 adapter (192.168.50.1).
 
-**Screenshot 1:** Virtual Network Editor with DHCP unticked
-![Virtual Network Editor](screenshots/01-vnet-editor.png) 
+**Screenshot 1:** Virtual Network Editor with DHCP unticked <br>
+<img src="screenshots/02-nat-settings.png" alt="NAT Settings" width="500">
 
 
 **Screenshot 2:** NAT Settings showing gateway 192.168.50.2
-![NAT Settings](screenshots/02-nat-settings.png)
+<br>
+<img src="screenshots/02-nat-settings.png" alt="NAT Settings" width="500">
+
 
 ## Part 2: Server build (GUI)
 
@@ -50,8 +50,8 @@ Steps:
 3. Attach the ISO and install Standard (Desktop Experience), Custom install. 
 4. Install VMware Tools and restart.
 5. Server Manager > Local Server > Time zone: Canberra, Melbourne, Sydney.
-6. `ncpa.cpl` > Ethernet0 > IPv4: 192.168.50.10, mask 255.255.255.0, gateway and DNS 192.168.50.2 (DNS is temporary). <br> **Screenshot 5:** Network Connection Details
-![IP details](screenshots/05-ip-details.png)
+6. `ncpa.cpl` > Ethernet0 > IPv4: 192.168.50.10, mask 255.255.255.0, gateway and DNS 192.168.50.2 (DNS is temporary). <br> **Screenshot 5:** Network Connection Details<br>
+<img src="screenshots/05-ip-details.png" alt="IP details" width="500">
 7. Server Manager > Local Server > Computer name > Change: DC01, restart. <br> **Screenshot 6:** computer name
 ![Computer name](screenshots/06-computer-name.png)
 
@@ -72,8 +72,8 @@ Steps:
 | `ping 192.168.50.2` | Pass: 4 of 4 replies, 0% loss, under 1 ms |
 | `nslookup google.com` | Addresses returned Pass: server 192.168.50.2 returned IPv4 and IPv6 addresses |
 
-**Screenshot 7:** `ping` and `nslookup` results
-![Tests](screenshots/07-tests.png) 
+**Screenshot 7:** `ping` and `nslookup` results<br>
+<img src="screenshots/07-tests.png" alt="Tests" width="500" >
 
 
 ## Troubleshooting
