@@ -12,10 +12,13 @@
 During Windows 11 setup, CLIENT01 became stuck on the **“Let's connect you to a network”** page. The only available option was **Install driver**.
 
 CLIENT01 had no working network connection and was not receiving an IP address from DHCP.
+![No Internet](screenshots/no_int.png)
 
 ## 2. Initial diagnosis
 
-Opened Command Prompt from Windows Setup using **Shift + Fn + F10** and ran:
+Opened Command Prompt from Windows Setup using **Shift + Fn + F10**
+![Opened Command Prompt](screenshots/cmd_prmpt.png)
+ and ran:
 
 ```cmd
 ipconfig /all
@@ -102,6 +105,8 @@ However, an exclusion entry also covered the entire same range:
 ```
 
 This meant every address in the scope was excluded from allocation. Although DHCP was running, authorised, active and correctly bound, it had no available address to lease to CLIENT01.
+
+![Exculsion](screenshots/exculsion.png)
 
 ## 4. Root cause
 
@@ -223,7 +228,11 @@ This opened the local-account creation flow on the Windows 11 setup screen (avai
 
 Once network connectivity is working, continue with the domain-join task.
 
+<br>
 1. Run `winver` on CLIENT01 and confirm that Windows is **Pro** or **Enterprise**. Windows Home cannot join a traditional Active Directory domain.
+
+![winver](screenshots/winver.png)
+<br>
 2. Check DNS resolution:
 
    ```cmd
@@ -232,16 +241,24 @@ Once network connectivity is working, continue with the domain-join task.
 
    It should resolve to `192.168.50.10`.
 
-3. Press **Win + R**, run `sysdm.cpl`, and select **Computer Name → Change**.
+
+3. Press **Win + R**, run `sysdm.cpl` , and select **Computer Name → Change**.
+
+
 4. Set the computer name to `CLIENT01`, apply the change and restart if prompted.
+
 5. Open the same window again, select **Domain**, and enter:
 
    ```text
    ad.vista.internal
    ```
 
+![Change Domain](screenshots/change-domain.png)
+<br>
+
 6. When prompted, enter an account authorised to join computers to the domain, such as the domain Administrator account.
-7. Restart CLIENT01 when the domain-join process completes.
+
+7. Restart `CLIENT01` when the domain-join process completes.
 
 ### Domain-join verification
 
@@ -252,6 +269,6 @@ whoami
 nltest /dsgetdc:ad.vista.internal
 ```
 
-On DC01, open **Active Directory Users and Computers** and confirm that CLIENT01 appears in the appropriate location, commonly the **Computers** container unless another OU was selected.
+On `DC01`, open **Active Directory Users and Computers** and confirm that CLIENT01 appears in the appropriate location, commonly the **Computers** container unless another OU was selected.
 
 **Note:** The DHCP incident is resolved. The domain join is a separate follow-up task and should only be marked complete after the verification steps succeed.
