@@ -12,12 +12,15 @@
 During Windows 11 setup, CLIENT01 became stuck on the **“Let's connect you to a network”** page. The only available option was **Install driver**.
 
 CLIENT01 had no working network connection and was not receiving an IP address from DHCP.
-![No Internet](screenshots/no_int.png)
+
+<img src="screenshots/no_int.png" alt="No Internet" width="700">
 
 ## 2. Initial diagnosis
 
 Opened Command Prompt from Windows Setup using **Shift + Fn + F10**
-![Opened Command Prompt](screenshots/cmd_prmpt.png)
+
+<img src="screenshots/cmd_prmpt.png" alt="Opened Command Prompt" width="700">
+
  and ran:
 
 ```cmd
@@ -106,7 +109,7 @@ However, an exclusion entry also covered the entire same range:
 
 This meant every address in the scope was excluded from allocation. Although DHCP was running, authorised, active and correctly bound, it had no available address to lease to CLIENT01.
 
-![Exculsion](screenshots/exculsion.png)
+<img src="screenshots/exculsion.png" alt="Exculsion" width="700">
 
 ## 4. Root cause
 
@@ -228,10 +231,12 @@ This opened the local-account creation flow on the Windows 11 setup screen (avai
 
 Once network connectivity is working, continue with the domain-join task.
 
-<br>
+
+
 1. Run `winver` on CLIENT01 and confirm that Windows is **Pro** or **Enterprise**. Windows Home cannot join a traditional Active Directory domain.
 
-![winver](screenshots/winver.png)
+<img src="screenshots/winver.png" alt="winver" width="500">
+
 <br>
 2. Check DNS resolution:
 
@@ -253,7 +258,8 @@ Once network connectivity is working, continue with the domain-join task.
    ad.vista.internal
    ```
 
-![Change Domain](screenshots/change-domain.png)
+
+<img src="screenshots/change-domain.png" alt="Change Domain" width="700">
 <br>
 
 6. When prompted, enter an account authorised to join computers to the domain, such as the domain Administrator account.
