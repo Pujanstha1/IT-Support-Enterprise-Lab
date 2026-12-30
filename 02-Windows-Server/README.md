@@ -100,6 +100,9 @@ flowchart LR
 
    <img src="screenshots/07-domain-sign-in.png" alt="Signing in as VISTA\Administrator" width="900">
 
+   Login > Server Manager > Tools > Active Directory Users and Computers <br>
+   We can see that our Domain **DC01** and the Domain Name `ad.vista.internal` in the Active Directory.
+
    <img src="screenshots/08-aduc.png" alt="Active Directory Users and Computers" width="700">
 
 ## 6. Configure DNS
@@ -108,17 +111,17 @@ flowchart LR
 A first `nslookup ad.vista.internal` on DC01 returned 192.168.50.10, but showed the DNS server as `UnKnown` at `::1` (the IPv6 loopback address).
 
 <img src="screenshots/09-nslookup-dc01.png" alt="nslookup on DC01" width="700">
-
+<br>
 1. Set the IPv6 DNS setting to automatic.
 
    <img src="screenshots/10-ipv6-automatic.png" alt="IPv6 DNS set to automatic" width="450">
-
+<br>
 2. In **DNS Manager**, create an IPv4 primary reverse lookup zone for `192.168.50`.
 
    <img src="screenshots/11-reverse-zone-id.png" alt="Reverse lookup zone network ID" width="600">
 
    <img src="screenshots/12-reverse-zone-complete.png" alt="Reverse lookup zone summary" width="450">
-
+<br>
 3. Open the `dc01` A record and tick **Update associated pointer (PTR) record**.
 4. Under **DC01 > Properties > Forwarders**, add `192.168.50.2`.
 
@@ -129,10 +132,11 @@ A first `nslookup ad.vista.internal` on DC01 returned 192.168.50.10, but showed 
 ## 7. Configure DHCP
 **Why:** clients receive their IP settings automatically.
 
+<br>
 1. Add the **DHCP Server** role.
 
    <img src="screenshots/14-add-dhcp-role.png" alt="Adding the DHCP Server role" width="900">
-
+<br>
 2. Select **Complete DHCP configuration** to authorise the server in AD.
 3. In **DHCP > IPv4**, create a new scope:
 
@@ -150,7 +154,7 @@ A first `nslookup ad.vista.internal` on DC01 returned 192.168.50.10, but showed 
 | DNS domain | ad.vista.internal |
 
 <img src="screenshots/16-scope-range.png" alt="DHCP scope address range" width="450">
-
+<br>
 4. Activate the scope.
 
 **Important:** the exclusion page is for addresses DHCP must *not* hand out. Do not enter the scope range there.
