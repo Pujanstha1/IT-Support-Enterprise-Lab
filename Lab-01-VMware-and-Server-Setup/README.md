@@ -36,7 +36,7 @@ Steps:
 5. Run `ipconfig` on the host and check the VMnet8 adapter (192.168.50.1).
 
 **Screenshot 1:** Virtual Network Editor with DHCP unticked <br>
-<img src="screenshots/02-nat-settings.png" alt="NAT Settings" width="500">
+<img src="screenshots/01-vnet-editor.png" alt="DHCP Settings" width="500">
 
 
 **Screenshot 2:** NAT Settings showing gateway 192.168.50.2

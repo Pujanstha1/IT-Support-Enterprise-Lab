@@ -64,14 +64,6 @@ Domain account password and lockout settings must be applied at domain level.
 
   <img src="screenshots/05-s-drive.png" alt="S: drive mapped for snguyen" width="800">
 
-- Liam's account locked, was unlocked, and he could sign in again.
-
-  <img src="screenshots/07-account-locked.png" alt="Account locked message" width="800">
-
-  <img src="screenshots/08-unlock-account.png" alt="Unlocking Liam Carter" width="450">
-
-  <img src="screenshots/09-liam-sign-in.png" alt="Liam signing in again" width="800">
-
 **Group Policy results on DC01:** this `gpresult /r` output is for `VISTA\Administrator` and shows Default Domain Policy applied.
 
 <img src="screenshots/06-gpresult-dc01.png" alt="gpresult /r on DC01" width="700">
@@ -80,6 +72,14 @@ Domain account password and lockout settings must be applied at domain level.
 
 **Group Policy results on user snguyen:** this `gpresult /r` output is for `VISTA\Administrator` and shows Default Domain Policy applied.
 <img src="screenshots/07-gpresult-dsnguyen01.png" alt="gpresult /r on DC01" width="700">
+
+- Liam's account locked, was unlocked, and he could sign in again.
+
+  <img src="screenshots/07-account-locked.png" alt="Account locked message" width="800">
+
+  <img src="screenshots/08-unlock-account.png" alt="Unlocking Liam Carter" width="450">
+
+  <img src="screenshots/09-liam-sign-in.png" alt="Liam signing in again" width="800">
 
 ## Troubleshooting
 
