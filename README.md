@@ -7,7 +7,7 @@ A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a f
 
 | Lab | Topic | Status |
 |---|---|---|
-| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/1.IP-Addressing) | Notes complete |
+| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/1.IP-Addressing.md) | Notes complete |
 | 1 | [VMware network, server and client setup](Lab-01-VMware-and-Server-Setup/README.md) | Complete |
 | 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
 | 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
