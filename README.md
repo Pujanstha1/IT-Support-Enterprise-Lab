@@ -2,7 +2,21 @@
 
 A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a fictional Australian small business. I am building it to develop Level 1 / Level 2 IT support and junior systems administration skills.
 
+## Labs
 > **Status:** In progress. Sections are marked complete only after the work has been performed and verified.
+
+| Lab | Topic | Status |
+|---|---|---|
+| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/1.IP-Addressing) | Notes complete |
+| 1 | [VMware network, server and client setup](Lab-01-VMware-and-Server-Setup/README.md) | Complete |
+| 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
+| 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
+| 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
+| 5 | Group Policy | In progress |
+
+## Service desk tickets
+
+- [Ticket-001: client not receiving an IP address](Service-Desk-Tickets/Ticket-001.md)
 
 ## Planned environment
 
@@ -22,20 +36,8 @@ flowchart TD
     NAT --- CLIENT01["CLIENT01 (DHCP)"]
 ```
 
-## Labs
 
-| Lab | Topic | Status |
-|---|---|---|
-| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/README.md) | Notes complete |
-| 1 | [VMware network, server and client setup](Lab-01-VMware-and-Server-Setup/README.md) | Complete |
-| 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
-| 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
-| 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
-| 5 | Group Policy | In progress |
 
-## Service desk tickets
-
-- [Ticket-001: client not receiving an IP address](Service-Desk-Tickets/Ticket-001.md)
 
 ## How each lab is documented
 
@@ -50,7 +52,7 @@ All company and user data is fictional.
 
 
 | Section | Skills | 
-|---|---|---|
+|---|---|
 | 01 Networking | IP addressing, DNS, DHCP, ports, troubleshooting | In 
 | 02 Windows Server | Installation, domain controller, DNS, DHCP | In 
 | 03 Active Directory | Users, groups, OUs, Group Policy, replication | 
