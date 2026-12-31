@@ -12,7 +12,7 @@ A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a f
 | 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
 | 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
 | 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
-| 5 | Group Policy | In progress |
+| 5 | [Group Policy](Lab-05-Group-Policy/README.md) | Complete |
 
 ## Service desk tickets
 
