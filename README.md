@@ -22,25 +22,44 @@ flowchart TD
     NAT --- CLIENT01["CLIENT01 (DHCP)"]
 ```
 
-## Progress
+## Labs
 
-| Section | Skills | Status |
+| Lab | Topic | Status |
 |---|---|---|
-| 01 Networking | IP addressing, DNS, DHCP, ports, troubleshooting | In progress |
-| 02 Windows Server | Installation, domain controller, DNS, DHCP | In progress |
-| 03 Active Directory | Users, groups, OUs, Group Policy, replication | Planned |
-| 04 File Services | Shares, NTFS permissions, access troubleshooting | Planned |
-| 05 Desktop Support | Windows, printers, Outlook, Teams, remote support | Planned |
-| 06 Security | Least privilege, firewall, MFA, incident response | Planned |
-| 07 Microsoft 365 | Onboarding, Exchange, Teams, OneDrive, Entra ID | Planned |
-| 08 Hybrid and Cloud | Hybrid identity, Entra Connect, migration concepts | Planned |
-| 09 PowerShell | Support commands and user administration scripts | Planned |
-| 10 Service Desk Scenarios | Simulated tickets with diagnosis and closure notes | Planned |
+| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/README.md) | Notes complete |
+| 1 | [VMware network, server and client setup](Lab-01-VMware-and-Server-Setup/README.md) | Complete |
+| 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
+| 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
+| 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
+| 5 | Group Policy | In progress |
+
+## Service desk tickets
+
+- [Ticket-001: client not receiving an IP address](Service-Desk-Tickets/Ticket-001.md)
 
 ## How each lab is documented
 
 Objective, business scenario, environment, prerequisites, diagram, implementation, commands, screenshots, testing, troubleshooting, lessons learned and real-world relevance.
 
-## Note
+## Environment
 
-This is a personal training lab. All company, user and ticket data is fictional. Screenshots are checked to remove passwords, tenant details and other sensitive information.
+VMware Workstation Pro, Windows Server 2022 (DC01), Windows 11 (CLIENT01), domain `ad.vista.internal`, subnet `192.168.50.0/24`.
+
+All company and user data is fictional.
+
+
+
+| Section | Skills | 
+|---|---|---|
+| 01 Networking | IP addressing, DNS, DHCP, ports, troubleshooting | In 
+| 02 Windows Server | Installation, domain controller, DNS, DHCP | In 
+| 03 Active Directory | Users, groups, OUs, Group Policy, replication | 
+| 04 File Services | Shares, NTFS permissions, access troubleshooting | 
+| 05 Desktop Support | Windows, printers, Outlook, Teams, remote support | 
+| 06 Security | Least privilege, firewall, MFA, incident response | 
+| 07 Microsoft 365 | Onboarding, Exchange, Teams, OneDrive, Entra ID | 
+| 08 Hybrid and Cloud | Hybrid identity, Entra Connect, migration concepts | 
+| 09 PowerShell | Support commands and user administration scripts | 
+| 10 Service Desk Scenarios | Simulated tickets with diagnosis and closure notes |
+
+
