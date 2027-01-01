@@ -13,9 +13,9 @@ A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a f
 | 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
 | 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
 | 5 | [Group Policy](Lab-05-Group-Policy/README.md) | Complete |
-| 6 | [Workplace Group Policies](Lab-08-Group-Policy-Workplace/README.md) | Complete |
-| 7 | [Account lockout investigation](Lab-06-Account-Lockout/README.md) | Complete |
-| 8 | [User offboarding](Lab-07-User-Offboarding/README.md)| Complete |
+| 6 | [Workplace Group Policies](Lab-06-Group-Policy-Settings/README.md) | Complete |
+| 7 | [Account lockout investigation](Lab-07-Account-Lockout/README.md) | Complete |
+| 8 | [User offboarding](Lab-08-User-Offboarding/README.md)| Complete |
 
 ## Service desk tickets
 
