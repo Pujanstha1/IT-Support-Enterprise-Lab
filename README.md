@@ -7,13 +7,15 @@ A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a f
 
 | Lab | Topic | Status |
 |---|---|---|
-| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/1.IP-Addressing.md) | Notes complete |
+| 0 | [Networking fundamentals](Lab-00-Networking-Fundamentals/1.IP-Addressing.md) | Complete |
 | 1 | [VMware network, server and client setup](Lab-01-VMware-and-Server-Setup/README.md) | Complete |
 | 2 | [Domain controller, DNS and DHCP](Lab-02-Domain-Controller-DNS-DHCP/README.md) | Complete |
 | 3 | [OUs, users and groups](Lab-03-Users-and-Groups/README.md) | Complete |
 | 4 | [File share and NTFS permissions](Lab-04-File-Share-Permissions/README.md) | Complete |
 | 5 | [Group Policy](Lab-05-Group-Policy/README.md) | Complete |
-| 6 | [Account lockout investigation](Lab-06-Account-Lockout/README.md) | Complete |
+| 6 | [Workplace Group Policies](Lab-08-Group-Policy-Workplace/README.md) | Complete |
+| 7 | [Account lockout investigation](Lab-06-Account-Lockout/README.md) | Complete |
+| 8 | [User offboarding](Lab-07-User-Offboarding/README.md)| Complete |
 
 ## Service desk tickets
 
