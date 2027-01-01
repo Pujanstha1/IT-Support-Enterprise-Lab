@@ -52,9 +52,19 @@ Steps:
 3. Attach the ISO and install Standard (Desktop Experience), Custom install. 
 4. Install VMware Tools and restart.
 5. Server Manager > Local Server > Time zone: Canberra, Melbourne, Sydney.
-6. `ncpa.cpl` > Ethernet0 > IPv4: 192.168.50.10, mask 255.255.255.0, gateway and DNS 192.168.50.2 (DNS is temporary). <br> **Screenshot 5:** Network Connection Details<br>
+6. `ncpa.cpl` > Ethernet0 > IPv4: 192.168.50.10, mask 255.255.255.0, gateway and DNS 192.168.50.2 (DNS is temporary). 
+
+<br>
+
+ **Screenshot 5:** Network Connection Details
+ <br>
 <img src="screenshots/05-ip-details.png" alt="IP details" width="500">
-7. Server Manager > Local Server > Computer name > Change: DC01, restart. <br> **Screenshot 6:** computer name
+
+7. **Server Manager > Local Server > Computer name > Change:** `DC01`, restart. 
+
+<br> 
+
+**Screenshot 6:** computer name
 ![Computer name](screenshots/06-computer-name.png)
 
 ## Progress checklist
