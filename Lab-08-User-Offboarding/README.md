@@ -1,6 +1,6 @@
 [Back to home](../README.md)
 
-# Lab 7: Offboarding a Departing User
+# Lab 8: Offboarding a Departing User
 
 ## Objective
 Remove a leaver's access safely while keeping the account for audit and retention.

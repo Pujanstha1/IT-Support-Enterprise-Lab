@@ -1,6 +1,6 @@
 [Back to home](../README.md)
 
-# Lab 6: Investigating an Account Lockout
+# Lab 7: Investigating an Account Lockout
 
 ## Objective
 Find which computer is locking a user's account.

@@ -1,6 +1,6 @@
 [Back to home](../README.md)
 
-# Lab 8: Eight Common Group Policy Settings
+# Lab 6: Eight Common Group Policy Settings
 
 ## Objective
 Apply common workplace policies with Group Policy and test each one.
@@ -58,6 +58,7 @@ Apply common workplace policies with Group Policy and test each one.
 <br>
 
 **Desktop Wallpaper** has been `Enabled`
+
 <img src="screenshots/06-wallpaper-enabled.png" alt="Desktop Wallpaper enabled" width="700">
 
 <br>
