@@ -16,7 +16,8 @@ A hands-on lab simulating the IT environment of **Vista Solutions Pty Ltd**, a f
 | 6 | [Workplace Group Policies](Lab-06-Group-Policy-Settings/README.md) | Complete |
 | 7 | [Account lockout investigation](Lab-07-Account-Lockout/README.md) | Complete |
 | 8 | [User offboarding](Lab-08-User-Offboarding/README.md)| Complete |
-| 9 | [Active Directory to Entra ID with Entra Cloud Sync](Lab-09-Entra-Cloud-Sync/README.md)| Complete |
+| 9 | [Hybrid Identity with Entra Cloud Sync](Lab-09-Entra-Cloud-Sync/README.md)| Complete |
+| 10 | [Hybrid Password Reset](Lab-10-Password-Reset/README.md)| Complete |
 
 ## Service desk tickets
 
