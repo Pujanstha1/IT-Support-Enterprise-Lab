@@ -8,7 +8,6 @@ Sync selected on-premises users and groups to Microsoft Entra ID, license them a
 ## Scenario
 Staff at Vista Solutions Pty Ltd need one identity for the office and the cloud.
 
-> In this guide, `<tenant>` stands for the tenant's real name. It is blacked out in the screenshots.
 
 ## The idea in plain English
 Until this lab, Sarah only existed in the office directory (**Active Directory on DC01**). Microsoft 365 has its own directory in the cloud (**Microsoft Entra ID**) and knows nothing about her.
